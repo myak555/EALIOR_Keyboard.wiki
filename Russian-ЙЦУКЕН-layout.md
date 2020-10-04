@@ -1,5 +1,9 @@
-# Mode 0: Latin Normal
-
 Corresponds to the standard US QWERTY layout.
 
+# Mode 0: Latin Normal
+
 ![ENGLISH_NORMAL](https://github.com/myak555/EALIOR_Keyboard/blob/main/Layout_Russian_Standard/ENGLISH_NORMAL_reference.png)
+
+# Mode 1: Latin Shifted
+
+![ENGLISH_SHIFTED](https://github.com/myak555/EALIOR_Keyboard/blob/main/Layout_Russian_Standard/ENGLISH_SHIFTED_reference.png)
