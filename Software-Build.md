@@ -1,5 +1,5 @@
 This build tested in both VSCode and Arduino IDE 1.8.12.
-The tested boards are Sparkfun Micro Pro with ATMega32U4 3.3 and 5.0 processors. There is no reason why this should not work on other common boards that have ATMega32U4, such as Leonardo. The software is using the standard Keyboard Arduino library and will not work on boards that do not support it.
+The tested boards are Sparkfun Micro Pro with ATMega32U4 3.3V and 5.0V processors. There is no reason why this should not work on other common boards that have ATMega32U4, such as Leonardo. The software is using the standard Keyboard Arduino library and will not work on boards that do not support HID natively.
 
 1. In Arduino IDE, install Low-Power library: https://github.com/rocketscream/Low-Power
 1. Set board as Sparkfun Micro Pro, processor as needed
